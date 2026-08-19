@@ -1,0 +1,76 @@
+/* ==========================================================================
+   AquaNexus — Green Farmer Theme & Design System
+   Smart Water. Thriving Life.
+   Primary Colors: #15803D (Emerald Green), #0284C7 (Aqua Water), #064E3B (Forest Dark)
+   Background: #F4FBF7, Cards: #FFFFFF
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Green Farmer Brand Palette */
+  --primary-blue: #15803D; /* Primary Green */
+  --primary-blue-dark: #0D5427;
+  --primary-blue-light: #E8F5E9;
+  
+  --aqua-cyan: #0284C7; /* Water Accent */
+  --aqua-cyan-light: #E0F2FE;
+  
+  --agri-green: #16A34A;
+  --agri-green-dark: #064E3B;
+  --agri-green-light: #ECFDF5;
+  
+  /* Status Colors */
+  --status-safe: #16A34A;
+  --status-good: #0284C7;
+  --status-caution: #D97706;
+  --status-warning: #EA580C;
+  --status-critical: #DC2626;
+
+  --status-safe-bg: #ECFDF5;
+  --status-good-bg: #E0F2FE;
+  --status-caution-bg: #FEF3C7;
+  --status-warning-bg: #FFEDD5;
+  --status-critical-bg: #FEE2E2;
+
+  /* Neutral Surface Colors */
+  --bg-app: #F4FBF7;
+  --bg-card: #FFFFFF;
+  --bg-sidebar: #072E1B;
+  --bg-sidebar-active: #15803D;
+  --border-color: #D1E7DD;
+  --border-hover: #A3D6BC;
+
+  /* Typography Colors */
+  --text-main: #062C18;
+  --text-muted: #4B6B58;
+  --text-light: #8BA897;
+  --text-white: #FFFFFF;
+
+  /* Elevation Shadows & Radius */
+  --shadow-sm: 0 1px 3px rgba(21, 128, 61, 0.06);
+  --shadow-md: 0 4px 14px rgba(21, 128, 61, 0.10);
+  --shadow-lg: 0 10px 25px rgba(21, 128, 61, 0.15);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
